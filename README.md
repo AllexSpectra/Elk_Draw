@@ -21,16 +21,22 @@ This repository only holds the downloads. Get the latest version under
   rotatable bonds, Fsp3, rule of five, SMILES; selected values can be inserted as text.
 - Analyze menu: structure information, estimated physical properties (Joback), structure check, formula and
   geometry optimisation (force field).
+- Calculations with the free programs MOPAC and xtb, for molecules of up to 50 atoms (hydrogens included):
+  geometry optimisation with MOPAC (PM7, PM6) or xtb (GFN2-xTB, GFN1-xTB, GFN-FF, g-xTB); with xtb also IR
+  spectrum, UV-Vis spectrum and reactivity (Fukui indices, electrophilicity).
 - Structures in Microsoft Word: insert them, double-click to edit them in Elk_Draw.
 - Files: Elk_Draw's own format and common chemistry formats (MOL/SDF, SMILES, CDXML and others);
   export as pictures.
 
-The quantum-chemical calculations (MOPAC, xtb, TD-DFT), NMR prediction from measured data, layers, Photoshop
-files and the Excel add-in are shown in the menus but are part of **Elk_Draw Pro** (contact below).
+Calculations on larger molecules, TD-DFT, the other MOPAC methods and tasks, the conformer search, NMR
+prediction from measured data, layers, Photoshop files and the Excel add-in are part of **Elk_Draw Pro**
+(contact below).
 
 ## Installing
 
-Nothing else needs to be installed on any of the systems: no .NET, no administrator rights.
+Nothing else needs to be installed on any of the systems: no .NET, no administrator rights. Only the
+calculations need [MOPAC](https://github.com/openmopac/mopac) or [xtb](https://github.com/grimme-lab/xtb),
+installed separately; UV-Vis spectra also need the programs stda and xtb4stda.
 
 ### Windows
 
