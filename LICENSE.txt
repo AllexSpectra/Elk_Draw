@@ -1,5 +1,5 @@
 Elk_Draw - Lizenzbedingungen / Licence terms
-Version 1.1, 5. November 2026
+Version 1.3, 23. Dezember 2026 / 23 December 2026
 
 Copyright (c) 2026 Oleksandr Karasyov. Alle Rechte vorbehalten / All rights reserved.
 Kontakt / Contact: alexkarasyov0@gmail.com
@@ -12,25 +12,27 @@ DEUTSCHE FASSUNG (verbindlich)
 ================================================================================
 
 1. Gegenstand
-   Diese Bedingungen gelten für das Programm Elk_Draw in allen Ausgaben (Elk_Draw und Elk_Draw
-   Pro, für Windows, macOS und Linux) einschließlich Dokumentation und Aktualisierungen
-   ("Software"). Rechteinhaber ist [NAME] ("Rechteinhaber").
+   Diese Bedingungen gelten für die Programme Elk_Draw und Elk_Draw Pro (für Windows, macOS und
+   Linux) einschließlich Dokumentation und Aktualisierungen ("Software"). Rechteinhaber ist
+   Oleksandr Karasyov ("Rechteinhaber").
 
 2. Nutzungsrecht
    2.1 Der Rechteinhaber räumt Ihnen unentgeltlich das einfache, nicht übertragbare Recht ein,
-       die Software zu installieren und zu nutzen
-       a) für private Zwecke,
-       b) für Lehre und Ausbildung (Schulen, Hochschulen, Aus- und Weiterbildung) und
-       c) für nichtkommerzielle akademische Forschung.
-   2.2 Jede andere Nutzung, insbesondere die Nutzung in oder für Unternehmen, für Auftrags-
-       forschung oder Auftragsarbeiten oder zur Erzielung von Einnahmen ("kommerzielle
-       Nutzung"), bedarf der vorherigen Zustimmung des Rechteinhabers in Textform (z. B. E-Mail).
-   2.3 Sie dürfen unveränderte, vollständige Kopien der Software einschließlich dieser
+       Elk_Draw für private Zwecke, für Lehre und Ausbildung (Schulen, Hochschulen, Aus- und
+       Weiterbildung) und für nichtkommerzielle akademische Forschung zu installieren und zu
+       nutzen.
+   2.2 Die Nutzung von Elk_Draw Pro bedarf stets einer Lizenz des Rechteinhabers, auch für Lehre
+       und akademische Forschung. Die Lizenz ist kostenpflichtig, soweit der Rechteinhaber sie
+       nicht unentgeltlich erteilt (z. B. zum Testen). Umfang, Nutzerzahl und Dauer ergeben sich
+       aus der erteilten Lizenz.
+   2.3 Jede andere Nutzung der Software, insbesondere die Nutzung in oder für Unternehmen, für
+       Auftragsforschung oder Auftragsarbeiten oder zur Erzielung von Einnahmen ("kommerzielle
+       Nutzung"), ist nur mit einer Lizenz für Elk_Draw Pro oder mit vorheriger Zustimmung des
+       Rechteinhabers in Textform (z. B. E-Mail) gestattet.
+   2.4 Sie dürfen unveränderte, vollständige Kopien von Elk_Draw einschließlich dieser
        Bedingungen und der Lizenzhinweise unentgeltlich an Dritte weitergeben. Für Dritte
-       gelten dann ebenfalls diese Bedingungen.
-   2.4 Elk_Draw darf nur nach Ziffer 2.1 genutzt werden. Für die
-       kommerzielle Nutzung nach Ziffer 2.2 ist Elk_Draw Pro bestimmt; die Zustimmung wird durch
-       eine Lizenz des Rechteinhabers für Elk_Draw Pro erteilt.
+       gelten dann ebenfalls diese Bedingungen. Kopien von Elk_Draw Pro und Lizenzdateien
+       dürfen nicht an Dritte weitergegeben werden.
 
 3. Einschränkungen
    Soweit nicht gesetzlich ausdrücklich erlaubt (insbesondere §§ 69d, 69e UrhG), ist es nicht
@@ -57,11 +59,23 @@ DEUTSCHE FASSUNG (verbindlich)
        deren Lizenzen.
 
 6. Gewährleistung und Haftung
-   6.1 Die Software wird unentgeltlich überlassen. Der Rechteinhaber haftet für Sach- und
-       Rechtsmängel nur, wenn er einen Mangel arglistig verschwiegen hat.
-   6.2 Im Übrigen haftet der Rechteinhaber nur für Vorsatz und grobe Fahrlässigkeit.
+   6.1 Unentgeltliche Nutzung: Soweit die Software unentgeltlich überlassen wird (Elk_Draw und
+       unentgeltlich erteilte Lizenzen für Elk_Draw Pro, z. B. zum Testen), haftet der
+       Rechteinhaber für Sach- und Rechtsmängel nur, wenn er einen Mangel arglistig
+       verschwiegen hat. Im Übrigen haftet er nur für Vorsatz und grobe Fahrlässigkeit.
+   6.2 Kostenpflichtige Lizenzen für Elk_Draw Pro:
+       a) Bei Sach- und Rechtsmängeln gelten die gesetzlichen Vorschriften. Wird die Software auf
+          Zeit überlassen, ist die verschuldensunabhängige Haftung für bereits bei
+          Vertragsschluss vorhandene Mängel (§ 536a Abs. 1 Alt. 1 BGB) ausgeschlossen.
+       b) Der Rechteinhaber haftet unbeschränkt für Vorsatz und grobe Fahrlässigkeit.
+       c) Bei einfacher Fahrlässigkeit haftet er nur für die Verletzung einer wesentlichen
+          Vertragspflicht, also einer Pflicht, deren Erfüllung die ordnungsgemäße Durchführung
+          des Vertrags überhaupt erst ermöglicht und auf deren Einhaltung der Kunde regelmäßig
+          vertrauen darf. Die Haftung ist dann auf den vertragstypischen, vorhersehbaren Schaden
+          begrenzt.
    6.3 Unberührt bleiben die Haftung für Schäden aus der Verletzung des Lebens, des Körpers oder
-       der Gesundheit sowie die Haftung nach dem Produkthaftungsgesetz.
+       der Gesundheit, die Haftung nach dem Produkthaftungsgesetz sowie bei arglistigem
+       Verschweigen eines Mangels oder Übernahme einer Garantie.
    6.4 Chemische Angaben und Berechnungen der Software (z. B. Namen, Summenformeln, Massen,
        Stereochemie, Spektren, Geometrien, Energien) können fehlerhaft oder unvollständig sein.
        Prüfen Sie Ergebnisse unabhängig, bevor Sie sich darauf verlassen, insbesondere vor
@@ -90,24 +104,25 @@ ENGLISH VERSION (for information only)
 ================================================================================
 
 1. Subject
-   These terms apply to the program Elk_Draw in all editions (Elk_Draw and Elk_Draw Pro, for
-   Windows, macOS and Linux), including documentation and updates ("Software"). The rights holder is
-   Oleksandr Karasyov ("Rights Holder").
+   These terms apply to the programs Elk_Draw and Elk_Draw Pro (for Windows, macOS and Linux),
+   including documentation and updates ("Software"). The rights holder is Oleksandr Karasyov
+   ("Rights Holder").
 
 2. Licence
    2.1 The Rights Holder grants you, free of charge, the non-exclusive, non-transferable right to
-       install and use the Software
-       a) for private purposes,
-       b) for teaching and education (schools, universities, training) and
-       c) for non-commercial academic research.
-   2.2 Any other use, in particular use in or for companies, for contract research or contract
-       work, or to generate income ("commercial use"), requires the Rights Holder's prior
-       permission in text form (e.g. e-mail).
-   2.3 You may pass on unmodified, complete copies of the Software, including these terms and the
+       install and use Elk_Draw for private purposes, for teaching and education (schools,
+       universities, training) and for non-commercial academic research.
+   2.2 Use of Elk_Draw Pro always requires a licence from the Rights Holder, also for teaching and
+       academic research. The licence is subject to a fee unless the Rights Holder grants it free
+       of charge (e.g. for a trial). Its scope, number of users and duration are set out in the
+       licence granted.
+   2.3 Any other use of the Software, in particular use in or for companies, for contract research
+       or contract work, or to generate income ("commercial use"), is permitted only with a
+       licence for Elk_Draw Pro or with the Rights Holder's prior permission in text form (e.g.
+       e-mail).
+   2.4 You may pass on unmodified, complete copies of Elk_Draw, including these terms and the
        licence notices, to others free of charge. These terms then apply to them as well.
-   2.4 Elk_Draw may be used only as set out in 2.1. Elk_Draw Pro is the
-       edition for commercial use under 2.2; the permission is given by a licence from the Rights
-       Holder for Elk_Draw Pro.
+       Copies of Elk_Draw Pro and licence files may not be passed on to others.
 
 3. Restrictions
    Except where expressly permitted by law (in particular Sections 69d and 69e of the German
@@ -131,11 +146,23 @@ ENGLISH VERSION (for information only)
        Software. You install and use them at your own responsibility and under their licences.
 
 6. Warranty and liability
-   6.1 The Software is provided free of charge. The Rights Holder is liable for defects in
-       quality or title only if he fraudulently concealed the defect.
-   6.2 Otherwise the Rights Holder is liable only for intent and gross negligence.
+   6.1 Use free of charge: Where the Software is provided free of charge (Elk_Draw and licences
+       for Elk_Draw Pro granted free of charge, e.g. for a trial), the Rights Holder is liable
+       for defects in quality or title only if he fraudulently concealed the defect. Otherwise
+       he is liable only for intent and gross negligence.
+   6.2 Paid licences for Elk_Draw Pro:
+       a) The statutory provisions apply to defects in quality and title. Where the Software is
+          provided for a limited period, strict liability for defects already present when the
+          contract was concluded (Section 536a(1), first alternative, of the German Civil Code)
+          is excluded.
+       b) The Rights Holder has unlimited liability for intent and gross negligence.
+       c) In cases of simple negligence he is liable only for breach of a material contractual
+          obligation, i.e. an obligation whose fulfilment is essential to the proper performance
+          of the contract and on whose observance the customer may regularly rely. Liability is
+          then limited to the foreseeable damage typical for this type of contract.
    6.3 Liability for injury to life, body or health and liability under the German Product
-       Liability Act remain unaffected.
+       Liability Act, for fraudulent concealment of a defect or under a guarantee remain
+       unaffected.
    6.4 Chemical information and calculations of the Software (e.g. names, formulas, masses,
        stereochemistry, spectra, geometries, energies) may be wrong or incomplete. Check results
        independently before relying on them, in particular before publications, regulatory
